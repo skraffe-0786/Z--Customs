@@ -52,7 +52,8 @@ INSTALLED_APPS = [
     'django.contrib.sessions',
     'django.contrib.messages',
     'django.contrib.staticfiles',
-    'Detailing_Website'
+    'Detailing_Website',
+    'django.contrib.sitemaps',
 
 ]
 
