@@ -8,13 +8,20 @@ from django.contrib.sitemaps.views import sitemap
 from Detailing_Website.sitemaps import StaticViewSitemap
 
 
+
 urlpatterns = [
     path('admin/', admin.site.urls),
-    path('', include('Detailing_Website.urls')),
-    path('sitemap.xml',sitemap, {'sitemaps':{'static':StaticViewSitemap}},
-         name='django.contrib.sitemaps.views.sitemap'
+
+    path(
+        'sitemap.xml',
+        sitemap,
+        {'sitemaps': {'static': StaticViewSitemap}},
+        name='django.contrib.sitemaps.views.sitemap'
     ),
+
+    path('', include('Detailing_Website.urls')),
 ]
+
 
 if settings.DEBUG:
     urlpatterns += static(
