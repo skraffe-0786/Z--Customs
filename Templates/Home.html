@@ -4,8 +4,17 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Z CUSTOMS | Cars & Bike Studio</title>
+    <title>Z Customs | Car & Bike Modification and Detailing Studio</title>
+    <meta name="description"
+        content="Discover Z Customs, your destination for car and bike modification, customization and detailing services. Explore our work and book your service today.">
+    <meta name="keywords"
+        content="Z Customs, car modification, bike modification, car detailing, bike detailing, vehicle customization">
+
+    <meta name="robots" content="index, follow">
+
     {% load static %}
+    <meta name="google-site-verification" content="6TQIqKSdUVqggb8EVhsyNSWkpybdODdFRGtC1zIQInU" />
+
     <link rel="stylesheet" href="{% static 'Home.css' %}">
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -14,12 +23,20 @@
 
 
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
-    <meta name="google-site-verification" content="6TQIqKSdUVqggb8EVhsyNSWkpybdODdFRGtC1zIQInU" />
+    <meta property="og:title" content="Z Customs | Car & Bike Studio">
+    <meta property="og:description"
+        content="Explore car and bike modification, customization and detailing at Z Customs.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://z-customs.onrender.com/">
+    <link rel="canonical" href="https://z-customs.onrender.com/">
 
+</head>
+
+<body>
     <!-- Navigation bar -->
     <header class="navbar">
         <a href="#" class="logo">
-            <img src="{% static 'logo.jpeg' %}" class="web_logo">
+            <img src="{% static 'logo.jpeg' %}" class="web_logo" alt="">
         </a>
 
         <nav class="nav-links">
@@ -32,9 +49,6 @@
         <i class="bi bi-search" id="search"></i>
         <a href="{% url 'BookNow' %}" class=" book-btn">Book Now ↗</a>
     </header>
-</head>
-
-<body>
     <section class="hero" id="home">
         <div class="hero-content">
             <p class="eyebrow">
@@ -71,33 +85,33 @@
 
             <div class="our">
                 <i class="bi bi-tools service-icon"></i>
-                <h5>MODIFICATION</h5>
+                <h3>MODIFICATION</h3>
                 <p>Engine,Exhaust,Suspension,aero kits & more</p>
             </div>
             <div class="our">
                 <i class="bi bi-stars service-icon"></i>
-                <h5>DETAILING</h5>
+                <h3>DETAILING</h3>
                 <P>Polishing, Paint Protection & Deep Cleaning</P>
-                
+
             </div>
             <div class="our">
                 <i class="bi bi-gear-wide-connected service-icon"></i>
-                <h5>PERFORMANCE</h5>
-                <p>Engine Tuning & Performance Upgarde</p>
+                <h3>PERFORMANCE</h3>
+                <p>Engine Tuning & Performance Upgrade</p>
             </div>
             <div class="our">
                 <i class="bi bi-circle service-icon"></i>
-                <h5>WHEELS & TYRES</h5>
+                <h3>WHEELS & TYRES</h3>
                 <p>Premium brands, custom fitment, alignment & balancing</p>
             </div>
             <div class="our">
                 <i class="bi bi-palette service-icon"></i>
-                <h5>WRAP & GRAPHICS</h5>
+                <h3>WRAP & GRAPHICS</h3>
                 <p>Custom Wrap, PPF, Unique design</p>
             </div>
             <div class="our">
                 <i class="bi bi-tools service-icon"></i>
-                <h5>CUSTOM BUILD</h5>
+                <h3>CUSTOM BUILD</h3>
                 <p>Your dream build, our experience</p>
             </div>
         </div>
@@ -105,7 +119,7 @@
     </section>
     <section class="service-gallery" id="work">
         <div class="service-card">
-            <img src="{% static 'porsche.jpg'  %}">
+            <img src="{% static 'porsche.jpg'  %}" alt="Car modification at Z Customs"  loading="lazy">
             <div class="card-content">
                 <h3>CAR MODIFICATION</h3>
                 <p>Engine | Exhaust | Suspension | Body Kits </p>
@@ -115,7 +129,7 @@
             </div>
         </div>
         <div class="service-card">
-            <img src="{% static 'z900.jpg' %}">
+            <img src="{% static 'z900.jpg' %}" alt="Bike modification at Z Customs">
             <div class="card-content">
                 <h3>BIKE MODIFICATION</h3>
                 <p>Performance | Exhaust | Custom Parts</p>
@@ -125,7 +139,7 @@
             </div>
         </div>
         <div class="service-card">
-            <img src="{% static 'detailing.jpg' %}">
+            <img src="{% static 'detailing.jpg' %}" alt="Vehicle detailing and paint protection">
             <div class="card-content">
                 <h3>DETAILING</h3>
                 <p>cermaic Coating | Paint Protection</p>
@@ -135,17 +149,17 @@
             </div>
         </div>
         <div class="service-card">
-            <img src="{% static 'wheels.jpg' %}">
+            <img src="{% static 'wheels.jpg' %}" alt="Custom alloy wheels and tyres">
             <div class="card-content">
-                <h3>WHEELS & TYERS</h3>
-                <p>Alloy Wheels | Tyers | Alignment</p>
+                <h3>WHEELS & TYRES</h3>
+                <p>Alloy Wheels | Tyres | Alignment</p>
                 <a href="#" class="card-arrow">
                     <i class="bi bi-arrow-right"></i>
                 </a>
             </div>
         </div>
         <div class="service-card">
-            <img src="{% static 'custom.jpg'  %}">
+            <img src="{% static 'custom.jpg'  %}" alt="Custom vehicle wraps and graphics">
             <div class="card-content">
                 <h3>WRAPS & GRAPHICS</h3>
                 <p>Unique Designs | PPF | Vinly Wraps</p>
@@ -156,7 +170,7 @@
         </div>
     </section>
     <section class="quote">
-        <img src="{% static 'lifestyle.png'  %}" class="quote_img">
+        <img src="{% static 'lifestyle.png'  %}" class="quote_img" alt="">
         <div class="quote_section">
             <h4>MORE THAN JUST A GARAGE</h4>
             <P class="head">IT'S A LIFESTYLE</P>
@@ -181,22 +195,22 @@
         </div>
         <div class="about_us">
             <i class="bi bi-shield-check service-icon "></i>
-            <h5>PREMIUM PRODUCTS</h5>
+            <h3>PREMIUM PRODUCTS</h3>
             <P class="letters">Top Quality brands</P>
         </div>
         <div class="about_us">
             <i class="bi bi-people service-icon"></i>
-            <h5>EXPECT TECHNICIANS</h5>
+            <h3>EXPERT TECHNICIANS</h3>
             <P class="letters">Skilled professionals</P>
         </div>
         <div class="about_us">
             <i class="bi bi-clock-history service-icon "></i>
-            <h5>QUALIT</h5>
+            <h3>QUALITY</h3>
             <P class="letters">Careful workmanship and attention to detail</P>
         </div>
         <div class="about_us">
             <i class="bi bi-clock-history service-icon"></i>
-            <h5>ON-TIME DELIVERY</h5>
+            <h3>ON-TIME DELIVERY</h3>
             <p class="letters">Reliable timelines and clear communication.</p>
         </div>
 
