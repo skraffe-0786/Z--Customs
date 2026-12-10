@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700;800&display=swap');
+
 
 :root {
     --black: #050705;
@@ -95,7 +95,7 @@ a {
     position: relative;
     overflow: hidden;
     background: linear-gradient(90deg,
-            rgba(3, 6, 4, 0.85)0%,
+            rgba(3, 6, 4, 0.85) 0%,
             rgba(3, 6, 4, 0.45) 38%,
             rgba(3, 6, 4, 0.05) 100%),
         url("ZCustoms.png") center 55% / cover no-repeat;
