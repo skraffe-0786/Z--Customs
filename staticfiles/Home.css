@@ -98,7 +98,7 @@ a {
             rgba(3, 6, 4, 0.85) 0%,
             rgba(3, 6, 4, 0.45) 38%,
             rgba(3, 6, 4, 0.05) 100%),
-        url("ZCustoms.png") center 55% / cover no-repeat;
+        url("ZCustoms.webp") center 55% / cover no-repeat;
     border-bottom: 1px solid #244326;
 }
 
